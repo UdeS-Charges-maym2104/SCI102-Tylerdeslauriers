@@ -1,11 +1,11 @@
-def age(annee_naissance: int) -> str:
-    """
-    Retourne "Votre âge est _age_ ans."
-    où _age_ est calculé à partir de l'année de naissance reçue.
-    """
-    from datetime import date
-    annee_courante = date.today().year
-    age_calc = annee_courante - int(annee_naissance)
-    if age_calc < 0:
-        age_calc = 0
-    return f"Votre âge est {age_calc} ans."
+
+
+from datetime import datetime
+
+def salutations(nom):
+    return f"Bonjour {nom}."
+
+def age(annee_naissance):
+    annee_naissance = int(annee_naissance)
+    annee_courante = datetime.now().year
+    return f"Votre âge est {annee_courante - annee_naissance} ans."
